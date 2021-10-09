@@ -1,7 +1,9 @@
 I play a game called sticks with my son, and I constantly lose.  It's such a simple game you would think I would be able to win half the time but nope not me. 
 
-That constant losing gave me the motivation to build an AI agent to play the game on my behalf. 
+That constant losing gave me the motivation to "write" a computer program to play the game on my behalf. I put the word write in quotes for a reason.  Traditionally the strategy and logic to play a game was programmed into the computer and then the computer would just follow out those instructions.  Given my win percentage, taking this tactic would have been a huge mistake.  
 
-I chose a style of machine learning called Q-learning.  Machine Learning is a bit different than traditional algorithms used to play a game.  Traditionally the strategy and logic was built into a program that could play a game.  With machine learning, all you do is program the rules for the game and the computer learns its stratgy. 
+Instead I chose to write a program that could teach itself to play.  Machine Learning is a bit different from traditional algorithms.  With machine learning, you program the rules for the game and the computer learns a strategy on it's own.   
 
-It is a reinforcement style technique based on the bellman equation using a Markov decision process.  The long and short of that sentence is that 
+This project is based on a style of reinforcement learning called Q-Learning.  The technique based on the bellman equation using a Markov decision process.  The long and short of that sentence is that the computer plays itself developing a strategy over time. 
+
+Engineering is what I call the science of the art of balance. 
