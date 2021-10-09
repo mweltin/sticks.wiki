@@ -6,4 +6,6 @@ Instead I chose to write a program that could teach itself to play.  Machine Lea
 
 This project is based on a style of reinforcement learning called Q-Learning.  The technique based on the bellman equation using a Markov decision process.  The long and short of that sentence is that the computer plays itself developing a strategy over time. 
 
-Engineering is what I call the science of the art of balance. 
+Engineering is what I call the science of the art of balance. Things to balance include how much of the past should I remember, how weight should I give my current move vs past moves, how often should I be exploring new moves vs relying on old moves.  
+
+The people over at DeepLizard.com do an AMAZING job explaining and going over all these concepts. I strongly recommend you check them out [here](https://deeplizard.com/learn/video/nyjbcRQ-uQ8).
