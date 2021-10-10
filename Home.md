@@ -1,3 +1,5 @@
+# Welcome to the Sticks project wiki
+
 I play a game called sticks with my son, and I constantly lose.  It's such a simple game you would think I would be able to win half the time but nope, not me. 
 
 That constant losing gave me the motivation to "write" a computer program to play the game on my behalf. I put the word write in quotes for a reason.  Traditionally, the strategy and logic to play a game was programmed into the computer and then the computer would just follow out those instructions.  Given my win percentage, taking this tactic would have been a huge mistake.  
